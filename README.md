@@ -1,9 +1,5 @@
 # 🔬 Edge-WaferNet: Real-Time Edge-AI Semiconductor Wafer Defect Detector & Yield Analytics
 
-[![Live Streamlit App](https://shields.io)](https://edge-wafernet-6vxer4lhdgelztcp2hcpcl.streamlit.app/)
-[![PyTorch](https://shields.io)](https://pytorch.org)
-[![ONNX Runtime](https://shields.io)](https://onnxruntime.ai)
-
 An ultra-lightweight **Depthwise-Separable Convolutional Neural Network (`13,769` parameters | `34.03 KB`)** engineered for real-time semiconductor wafer-map defect inspection, **Grad-CAM visual explainability**, and **C++ / ONNX Runtime edge deployment**.
 
 👉 **[Launch Live Semiconductor Fab Inspection Dashboard](https://edge-wafernet-6vxer4lhdgelztcp2hcpcl.streamlit.app/)**
