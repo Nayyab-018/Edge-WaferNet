@@ -1,5 +1,9 @@
 # 🔬 Edge-WaferNet: Real-Time Edge-AI Semiconductor Wafer Defect Detector & Yield Analytics
+📄 **Preprint:** [DOI: 10.5281/zenodo.24754716](https://doi.org/10.5281/zenodo.24754716) | [PDF](Edge_WaferNet.pdf)
 
+> Edge-WaferNet: Ultra-Lightweight Depthwise-Separable CNN with Grad-CAM Explainability for Sub-Millisecond Semiconductor Wafer Defect Inspection — 13,769 params, 34 KB, 83.18% accuracy, 0.0390 ms inference, Grad-CAM explainability.
+
+---
 An ultra-lightweight **Depthwise-Separable Convolutional Neural Network (`13,769` parameters | `34.03 KB`)** engineered for real-time semiconductor wafer-map defect inspection, **Grad-CAM visual explainability**, and **C++ / ONNX Runtime edge deployment**.
 
 👉 **[Launch Live Semiconductor Fab Inspection Dashboard](https://edge-wafernet-6vxer4lhdgelztcp2hcpcl.streamlit.app/)**
